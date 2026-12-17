@@ -1,0 +1,23 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="xMinYMin meet"
+     viewBox="0 0 850 940" width="680px" height="752px" xml:lang="en"
+     class="main">
+
+  <title>Triples resulting from the TriG example</title>
+  <desc>The area is divived into two squares. The left area, in a blue tint, represents the named graph labelled with the URL to Bobs homepage. The right, tinted green, is labelled with the wikidata URL for the data page of Mona Lisa. Within are nodes, depicted as circles, representing the entities, with pointed arrows labelled with prefixed names for each predicate.</desc>
+
+  <style>@import url('figures.css');</style>
+
+  <rect class="bg" width="101%" height="101%" x="0" y="0" />
+
+  <foreignObject x="0" y="0" width="850" height="940">
+    <object xmlns="http://www.w3.org/1999/xhtml" data="include-multiple-graphs-iris.svg">
+    </object>
+  </foreignObject>
+
+  <foreignObject x="0" y="110" width="850" height="579">
+    <object xmlns="http://www.w3.org/1999/xhtml" data="include-graph-iris.svg">
+    </object>
+  </foreignObject>
+
+</svg>

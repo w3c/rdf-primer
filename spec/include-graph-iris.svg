@@ -1,0 +1,168 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="xMinYMin meet"
+     viewBox="0 0 850 579" width="850px" height="579px" xml:lang="en">
+
+  <style>@import url('figures.css')</style>
+  <defs>
+    <marker
+       style="overflow:visible"
+       id="ConcaveTriangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="2"
+       markerHeight="2"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 6,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"/>
+    </marker>
+  </defs>
+
+  <script href="svg-use-labels.js"></script>
+
+  <g id="main">
+
+    <g transform="translate(50,30)">
+      <text x="0" y="0" style="fill:var(--blue)" class="label">Alice</text>
+      <text x="0" y="20" class="iri">http://example.org/alice#me</text>
+      <g transform="translate(40,60)">
+        <circle cx="0" cy="0" r="20" style="fill:none;stroke-width:2;stroke:var(--blue)"/>
+        <use href="#personicon" style="fill:var(--blue)" transform="scale(0.05) translate(-262,-262)"/>
+      </g>
+    </g>
+    <g transform="translate(190,240)">
+      <circle cx="20" cy="20" r="66" style="fill:var(--blue)"/>
+      <use href="#personicon" style="fill:var(--white)" transform="scale(0.14) translate(-110,-180)"/>
+      <text x="5" y="66" style="fill:var(--white)" class="label">Bob</text>
+      <text x="-60" y="104" class="iri">http://example.org/bob#me</text>
+      <g class="arrow blue">
+        <path d="m 83.0,20.0 148.0,0.0" id="pth-topic_interest" />
+        <text dy="-10"><textPath href="#pth-topic_interest" text-anchor="middle" startOffset="50%" title="is interested in">foaf:topic_interest</textPath></text>
+      </g>
+      <g class="arrow back blue" transform="rotate(55)">
+        <text dy="-10"><textPath href="#pth-6744ed41" text-anchor="middle" startOffset="50%" title="is a friend of">foaf:knows</textPath></text>
+        <path id="pth-6744ed41" d="m -140.0,0.0 102.0,0.0" />
+      </g>
+
+      <g transform="translate(0,-60)">
+        <g class="arrow back blue" transform="rotate(-55) translate(-100,30)">
+          <text dy="-10"><textPath href="#pth-6744ec95" text-anchor="middle" startOffset="50%" title="is a">rdf:type</textPath></text>
+          <path id="pth-6744ec95" d="m -153.0,0.0 140.0,0.0" />
+        </g>
+        <g transform="translate(-170,264)">
+          <text x="10" y="0" class="blue label">Person</text>
+          <text x="0" y="20" style="fill:var(--blue)" class="pname">foaf:Person</text>
+        </g>
+      </g>
+      <g transform="translate(-10,-50)">
+        <g class="arrow blue" transform="rotate(55) translate(290,0)">
+          <text dy="-10"><textPath href="#pth-6744ed6e" text-anchor="middle" startOffset="50%" title="is born on">schema:birthDate</textPath></text>
+          <path id="pth-6744ed6e" d="m -153.0,0.0 160.0,0.0" />
+        </g>
+        <g transform="translate(92,264)">
+          <text x="0" y="20" style="fill:var(--blue)" class="label" title=" &#160; &#160; &#160; 4 July 1990">"1990-07-04"^^xsd:date</text>
+        </g>
+      </g>
+
+    </g>
+
+    <g transform="translate(640,30)">
+      <text x="-55" y="0" style="fill:var(--green)" class="label">Leonardo Da Vinci</text>
+      <text x="-55" y="20" class="iri">http://dbpedia.org/resource/Leonardo_da_Vinci</text>
+      <circle cx="30" cy="60" r="25" style="stroke-width:2;fill:none;stroke:var(--green)"/>
+      <circle cx="30" cy="60" r="22" style="fill:url(#LeonardoImage)"/>
+    </g>
+
+    <g transform="translate(494,240)">
+      <g>
+        <circle cx="20" cy="20" r="68" style="fill:var(--bg);stroke:none"/>
+        <circle cx="20" cy="20" r="64" style="stroke:var(--red);stroke-width:2;fill:none"/>
+        <circle cx="20" cy="20" r="60" style="fill:url(#MonaLisaImage)"/>
+        <text x="-30" y="108" style="fill:var(--red)" class="label">The Mona Lisa</text>
+        <text x="-78" y="128" class="iri">http://www.wikidata.org/entity/Q12418</text>
+        <g class="arrow green detail">
+          <text dy="-10">
+            <textPath href="#pth-title" text-anchor="middle" startOffset="50%" title="has title">dcterms:title</textPath>
+          </text>
+          <path id="pth-title" d="m 88.0,20.0 110.0,0.0" />
+        </g>
+        <text x="220" y="25" style="fill:var(--green)" class="label detail">"Mona Lisa"</text>
+      </g>
+      <g class="arrow green" transform="rotate(-45)">
+        <path d="m 67.0,30.0 114.0,-10.0" id="creator" />
+        <text dy="-10">
+          <textPath href="#creator" text-anchor="middle" startOffset="50%" title="was created by">dcterms:creator</textPath>
+        </text>
+      </g>
+    </g>
+
+    <g transform="translate(640,430)">
+      <g class="arrow back green" transform="rotate(50) translate(-88,-45)">
+        <path d="m -45.0,0.0 140.0,0.0" id="subject"/>
+        <text dy="-10">
+          <textPath href="#subject" text-anchor="middle" startOffset="50%" title="is about">dcterms:subject</textPath>
+        </text>
+      </g>
+      <g transform="translate(50,0)">
+        <circle cx="0" cy="0" r="26" style="stroke:var(--green);stroke-width:1.6;fill:none"/>
+        <circle cx="0" cy="0" r="18" style="stroke:var(--green);fill:var(--green);stroke-width:1.0;fill-opacity:0.2"/>
+        <polygon transform="translate(-4, -7)"
+          points="0,0 12,7 0,14" style="stroke-width:3;stroke-linejoin:round;stroke:var(--green);fill:var(--green)"/>
+        <text x="-110" y="54" style="fill:var(--green)" class="label">La Joconde à Washington</text>
+        <text x="-110" y="74" class="iri">
+          <tspan>http://data.europeana.eu/item/04802/243FA</tspan>
+          <tspan dx="-235" dy="20">8618938F4117025F17A8B813C5F9AA4D619</tspan>
+        </text>
+      </g>
+    </g>
+
+  </g>
+
+  <defs>
+    <pattern id="MonaLisaImage" width="100%" height="100%"
+            patternTransform="scale(2.3) translate(-130,14)"
+            viewBox="0 0 322 480" preserveAspectRatio="xMidYMid">
+            >
+      <image href="Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+            width="322" height="480" />
+    </pattern>
+    <pattern id="LeonardoImage" width="120%" height="120%"
+            patternTransform="scale(1.2) translate(-10,-8)"
+            viewBox="0 0 200 240" preserveAspectRatio="xMidYMid">
+      <image href="200px-Portrait_of_Leonardo_da_Vinci_by_Lattanzio_Querena.jpg"
+            width="200" height="240" />
+    </pattern>
+    <g id="personicon">
+      <path d="M458.159,404.216c-18.93-33.65-49.934-71.764-100.409-93.431c-28.868,20.196-63.938,32.087-101.745,32.087 c-37.828,0-72.898-11.89-101.767-32.087c-50.474,21.667-81.479,59.782-100.398,93.431C28.731,448.848,48.417,512,91.842,512 c43.426,0,164.164,0,164.164,0s120.726,0,164.153,0C463.583,512,483.269,448.848,458.159,404.216z"/>
+      <path d="M256.005,300.641c74.144,0,134.231-60.108,134.231-134.242v-32.158C390.236,60.108,330.149,0,256.005,0 c-74.155,0-134.252,60.108-134.252,134.242V166.4C121.753,240.533,181.851,300.641,256.005,300.641z"/>
+    </g>
+  </defs>
+
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dcterms="http://purl.org/dc/terms/"
+             xmlns:dctype="http://purl.org/dc/dcmitype/">
+      <dctype:Image rdf:about="">
+        <dcterms:hasPart>
+          <dctype:Image rdf:about="1024px-Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg">
+            <dcterms:isFormatOf rdf:resource="https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"/>
+            <dcterms:title xml:lang="en">Mona Lisa, by Leonardo da Vinci, from C2RMF retouched</dcterms:title>
+            <dcterms:description xml:lang="en">Public domain, via Wikimedia Commons</dcterms:description>
+            <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/mark/1.0/"/>
+          </dctype:Image>
+        </dcterms:hasPart>
+        <dcterms:hasPart>
+          <dctype:Image rdf:about="640px-Portrait_of_Leonardo_da_Vinci_by_Lattanzio_Querena.jpg">
+            <dcterms:isFormatOf rdf:resource="https://commons.wikimedia.org/wiki/File:Portrait_of_Leonardo_da_Vinci_by_Lattanzio_Querena.jpg"/>
+            <dcterms:title xml:lang="en">Portrait of Leonardo da Vinci by Lattanzio Querena</dcterms:title>
+            <dcterms:description xml:lang="en">Public domain, via Wikimedia Commons</dcterms:description>
+            <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/mark/1.0/"/>
+          </dctype:Image>
+        </dcterms:hasPart>
+      </dctype:Image>
+    </rdf:RDF>
+  </metadata>
+</svg>
