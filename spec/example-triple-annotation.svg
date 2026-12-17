@@ -1,6 +1,10 @@
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg"
      preserveAspectRatio="xMinYMin meet"
-     viewBox="0 0 602 400" width="602px" height="400px" xml:lang="en">
+     viewBox="0 0 602 400" width="602px" height="400px" xml:lang="en"
+     class="main">
+
+  <title>Informal triple annotation example</title>
+  <desc>A concretization of a statement described with its own characteristics.</desc>
 
   <style>@import url('figures.css');</style>
   <defs>
@@ -34,13 +38,7 @@
     </g>
   </defs>
 
-  <rect
-      style="fill:var(--bg)"
-      width="101%"
-      height="101%"
-      x="0"
-      y="0"
-      />
+  <rect class="bg" width="101%" height="101%" x="0" y="0" />
 
     <g transform="translate(120,80)">
       <circle cx="20" cy="20" r="62" style="fill:var(--blue)"/>
@@ -87,4 +85,20 @@
       </g>
     </g>
 
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dcterms="http://purl.org/dc/terms/"
+             xmlns:dctype="http://purl.org/dc/dcmitype/">
+      <dctype:Image rdf:about="">
+        <dcterms:hasPart>
+          <dctype:Image rdf:about="Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg">
+            <dcterms:isFormatOf rdf:resource="https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"/>
+            <dcterms:title xml:lang="en">Mona Lisa, by Leonardo da Vinci, from C2RMF retouched</dcterms:title>
+            <dcterms:description xml:lang="en">Public domain, via Wikimedia Commons</dcterms:description>
+            <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/mark/1.0/"/>
+          </dctype:Image>
+        </dcterms:hasPart>
+      </dctype:Image>
+    </rdf:RDF>
+  </metadata>
 </svg>
