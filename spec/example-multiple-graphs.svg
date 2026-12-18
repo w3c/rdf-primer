@@ -8,11 +8,11 @@
   </style>
   <rect class="bg" width="101%" height="101%" x="0" y="0" />
   <foreignObject x="0" y="0" width="850" height="940">
-    <object xmlns="http://www.w3.org/1999/xhtml" data="include-multiple-graphs-iris.svg#labels">
+    <object xmlns="http://www.w3.org/1999/xhtml" data="include-multiple-graphs-iris.svg#informal">
     </object>
   </foreignObject>
   <foreignObject x="0" y="110" width="850" height="579">
-    <object xmlns="http://www.w3.org/1999/xhtml" data="include-graph-iris.svg#labels">
+    <object xmlns="http://www.w3.org/1999/xhtml" data="include-graph-iris.svg#informal">
     </object>
   </foreignObject>
 </svg>

@@ -1,6 +1,6 @@
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg"
      preserveAspectRatio="xMinYMin meet"
-     viewBox="0 0 850 579" width="850px" height="579px" xml:lang="en">
+     viewBox="0 0 850 579" width="850px" height="579px" xml:lang="en" id="informal">
 
   <style>@import url('figures.css')</style>
   <defs>
@@ -21,8 +21,6 @@
     </marker>
   </defs>
 
-  <script href="svg-use-labels.js"></script>
-
   <g id="main">
 
     <g transform="translate(50,30)">
@@ -40,16 +38,16 @@
       <text x="-60" y="104" class="iri">http://example.org/bob#me</text>
       <g class="arrow blue">
         <path d="m 83.0,20.0 148.0,0.0" id="pth-topic_interest" />
-        <text dy="-10"><textPath href="#pth-topic_interest" text-anchor="middle" startOffset="50%" title="is interested in">foaf:topic_interest</textPath></text>
+        <text dy="-10"><textPath href="#pth-topic_interest" text-anchor="middle" startOffset="50%"><tspan class="plabel">is interested in</tspan><tspan class="pname">foaf:topic_interest</tspan></textPath></text>
       </g>
       <g class="arrow back blue" transform="rotate(55)">
-        <text dy="-10"><textPath href="#pth-6744ed41" text-anchor="middle" startOffset="50%" title="is a friend of">foaf:knows</textPath></text>
+        <text dy="-10"><textPath href="#pth-6744ed41" text-anchor="middle" startOffset="50%"><tspan class="plabel">is a friend of</tspan><tspan class="pname">foaf:knows</tspan></textPath></text>
         <path id="pth-6744ed41" d="m -140.0,0.0 102.0,0.0" />
       </g>
 
       <g transform="translate(0,-60)">
         <g class="arrow back blue" transform="rotate(-55) translate(-100,30)">
-          <text dy="-10"><textPath href="#pth-6744ec95" text-anchor="middle" startOffset="50%" title="is a">rdf:type</textPath></text>
+          <text dy="-10"><textPath href="#pth-6744ec95" text-anchor="middle" startOffset="50%"><tspan class="plabel">is a</tspan><tspan class="pname">rdf:type</tspan></textPath></text>
           <path id="pth-6744ec95" d="m -153.0,0.0 140.0,0.0" />
         </g>
         <g transform="translate(-170,264)">
@@ -59,11 +57,11 @@
       </g>
       <g transform="translate(-10,-50)">
         <g class="arrow blue" transform="rotate(55) translate(290,0)">
-          <text dy="-10"><textPath href="#pth-6744ed6e" text-anchor="middle" startOffset="50%" title="is born on">schema:birthDate</textPath></text>
+          <text dy="-10"><textPath href="#pth-6744ed6e" text-anchor="middle" startOffset="50%"><tspan class="plabel">is born on</tspan><tspan class="pname">schema:birthDate</tspan></textPath></text>
           <path id="pth-6744ed6e" d="m -153.0,0.0 160.0,0.0" />
         </g>
         <g transform="translate(92,264)">
-          <text x="0" y="20" style="fill:var(--blue)" class="label" title=" &#160; &#160; &#160; 4 July 1990">"1990-07-04"^^xsd:date</text>
+          <text x="0" y="20" style="fill:var(--blue)" class="label"><tspan class="plabel"> &#160; &#160; &#160; 4 July 1990</tspan><tspan class="pname">"1990-07-04"^^xsd:date</tspan></text>
         </g>
       </g>
 
@@ -85,7 +83,7 @@
         <text x="-78" y="128" class="iri">http://www.wikidata.org/entity/Q12418</text>
         <g class="arrow green detail">
           <text dy="-10">
-            <textPath href="#pth-title" text-anchor="middle" startOffset="50%" title="has title">dcterms:title</textPath>
+            <textPath href="#pth-title" text-anchor="middle" startOffset="50%"><tspan class="plabel">has title</tspan><tspan class="pname">dcterms:title</tspan></textPath>
           </text>
           <path id="pth-title" d="m 88.0,20.0 110.0,0.0" />
         </g>
@@ -94,7 +92,7 @@
       <g class="arrow green" transform="rotate(-45)">
         <path d="m 67.0,30.0 114.0,-10.0" id="creator" />
         <text dy="-10">
-          <textPath href="#creator" text-anchor="middle" startOffset="50%" title="was created by">dcterms:creator</textPath>
+          <textPath href="#creator" text-anchor="middle" startOffset="50%"><tspan class="plabel">was created by</tspan><tspan class="pname">dcterms:creator</tspan></textPath>
         </text>
       </g>
     </g>
@@ -103,7 +101,7 @@
       <g class="arrow back green" transform="rotate(50) translate(-88,-45)">
         <path d="m -45.0,0.0 140.0,0.0" id="subject"/>
         <text dy="-10">
-          <textPath href="#subject" text-anchor="middle" startOffset="50%" title="is about">dcterms:subject</textPath>
+          <textPath href="#subject" text-anchor="middle" startOffset="50%"><tspan class="plabel">is about</tspan><tspan class="pname">dcterms:subject</tspan></textPath>
         </text>
       </g>
       <g transform="translate(50,0)">

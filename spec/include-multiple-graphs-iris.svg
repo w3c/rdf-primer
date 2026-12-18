@@ -1,6 +1,6 @@
 <svg version="1.1" xmlns="http://www.w3.org/2000/svg"
      preserveAspectRatio="xMinYMin meet"
-     viewBox="0 0 850 940" width="850px" height="940px" xml:lang="en">
+     viewBox="0 0 850 940" width="850px" height="940px" xml:lang="en" id="informal">
 
   <style>@import url('figures.css')</style>
   <defs>
@@ -20,8 +20,6 @@
          style="fill:context-stroke;fill-rule:evenodd;stroke:none"/>
     </marker>
   </defs>
-
-  <script href="svg-use-labels.js"></script>
 
   <defs>
     <g id="bobgraphiri">
@@ -69,12 +67,12 @@
     <g class="arrow blue">
       <path d="m 230.0,10.0 160.0,-35.0" id="rights" />
       <text dy="-10">
-        <textPath href="#rights" startOffset="50%" title="has license">dcterms:rights</textPath>
+        <textPath href="#rights" startOffset="50%"><tspan class="plabel">has license</tspan><tspan class="pname">dcterms:rights</tspan></textPath>
       </text>
     <g class="arrow blue">
       <path d="m 230.0,40.0 160.0,35.0" id="publisher" />
       <text dy="20">
-        <textPath href="#publisher" startOffset="50%" title="is published by">dcterms:publisher</textPath>
+        <textPath href="#publisher" startOffset="50%"><tspan class="plabel">is published by</tspan><tspan class="pname">dcterms:publisher</tspan></textPath>
       </text>
     </g>
     </g>
