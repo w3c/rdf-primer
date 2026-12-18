@@ -1,0 +1,74 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="xMinYMin meet"
+     viewBox="0 0 602 503" width="602px" height="503px" xml:lang="en"
+     class="main">
+
+  <title>Blank node example: cypress tree</title>
+
+  <style>@import url('figures.css');</style>
+  <defs>
+    <marker
+       style="overflow:visible"
+       id="ConcaveTriangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="2"
+       markerHeight="2"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 6,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"/>
+    </marker>
+  </defs>
+
+  <defs>
+    <clipPath id="cutout">
+      <rect x="440" y="40" width="560" height="560"/>
+    </clipPath>
+  </defs>
+
+  <rect class="bg" width="101%" height="101%" x="0" y="0" />
+
+  <g transform="translate(20,60)">
+    <g transform="translate(-220,20)">
+      <image href="1024px-Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"
+            width="1024" height="1526"
+            clip-path="url(#cutout)"
+            transform="scale(0.5)" />
+    </g>
+    <text x="120" y="-10" class="label" style="fill:var(--red)">The Mona Lisa</text>
+    <g class="arrow green" transform="translate(180,0)">
+      <text x="10" y="20">background includes</text>
+      <path d="m 0.0,0.0 0.0,120.0" />
+    </g>
+    <circle cx="176" cy="188" r="44" style="stroke:var(--white);stroke-width:3;fill:none;stroke-dasharray:8.0,3.0;stroke-dashoffset:0"/>
+    <text x="170" y="196" class="label" style="fill:var(--white); font-style: italic">X</text>
+    <g transform="translate(140,180)">
+      <g class="arrow green">
+        <text x="170" y="10">is a</text>
+        <path d="m 84.0,20.0 150.0,0.0" />
+      </g>
+      <text x="260" y="25"  style="fill:var(--green)" class="label">cypress tree</text>
+    </g>
+  </g>
+
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dcterms="http://purl.org/dc/terms/"
+             xmlns:dctype="http://purl.org/dc/dcmitype/">
+      <dctype:Image rdf:about="">
+        <dcterms:hasPart>
+          <dctype:Image rdf:about="1024px-Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg">
+            <dcterms:isFormatOf rdf:resource="https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_retouched.jpg"/>
+            <dcterms:title xml:lang="en">Mona Lisa, by Leonardo da Vinci, from C2RMF retouched</dcterms:title>
+            <dcterms:description xml:lang="en">Public domain, via Wikimedia Commons</dcterms:description>
+            <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/mark/1.0/"/>
+          </dctype:Image>
+        </dcterms:hasPart>
+      </dctype:Image>
+    </rdf:RDF>
+  </metadata>
+</svg>

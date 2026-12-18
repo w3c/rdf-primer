@@ -17,6 +17,10 @@ svg {
   }
 }
 
+svg.main { background-color:#333; margin: auto }
+
+rect.bg { fill:var(--bg) }
+
 text, textPath { fill:var(--fg); stroke:none }
 
 .label { font-size:18px; font-weight:bold }
@@ -36,3 +40,9 @@ text.iri { font-size:12px; fill:var(--fg); stroke:none }
 .arrow textPath { text-anchor: middle }
 .arrow path { stroke-width:2.0;marker-end:url(#ConcaveTriangle) }
 .arrow.back path { stroke-width:1.6;marker-end:none;marker-start:url(#ConcaveTriangle) }
+
+.plabel { display: none }
+#informal:target {
+  .iri, .pname, .detail { display: none }
+  .plabel { display: block }
+}

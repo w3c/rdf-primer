@@ -1,0 +1,125 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="xMinYMin meet"
+     viewBox="0 0 850 940" width="850px" height="940px" xml:lang="en" id="informal">
+
+  <style>@import url('figures.css')</style>
+  <defs>
+    <marker
+       style="overflow:visible"
+       id="ConcaveTriangle"
+       refX="0"
+       refY="0"
+       orient="auto-start-reverse"
+       markerWidth="2"
+       markerHeight="2"
+       viewBox="0 0 1 1"
+       preserveAspectRatio="xMidYMid">
+      <path
+         transform="scale(0.7)"
+         d="M -2,-4 6,0 -2,4 c 2,-2.33 2,-5.66 0,-8 z"
+         style="fill:context-stroke;fill-rule:evenodd;stroke:none"/>
+    </marker>
+  </defs>
+
+  <defs>
+    <g id="bobgraphiri">
+      <rect
+          style="stroke:var(--blue);fill:var(--bg);stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+          width="230"
+          height="56"
+          rx="10"
+          />
+      <text x="30" y="32" style="fill:var(--blue);font-size:16">http://example.org/bob</text>
+    </g>
+  </defs>
+
+  <rect
+      style="fill:var(--blue);fill-opacity:0.1"
+      width="510"
+      height="690"
+      x="3.4"
+      y="3.8"
+      />
+  <use transform="translate(120,20)" style="fill:var(--bg)" href="#bobgraphiri"/>
+
+  <rect
+      style="fill:var(--green);fill-opacity:0.1"
+      width="327.25"
+      height="690"
+      x="517"
+      y="3.8"
+      />
+  <g transform="translate(550,20)">
+    <rect
+        style="fill:var(--bg);stroke:var(--green);stroke-width:1;stroke-linecap:round;stroke-linejoin:round"
+        width="260"
+        height="56"
+        rx="10"
+        />
+      <text x="20" y="25" style="fill:var(--green);font-size:16;white-space:normal">
+        <tspan>https://www.wikidata.org/wiki/</tspan>
+        <tspan x="20" dy="1.1em">Special:EntityData/Q12418</tspan>
+      </text>
+  </g>
+
+  <g transform="translate(20,800)">
+    <use href="#bobgraphiri"/>
+    <g class="arrow blue">
+      <path d="m 230.0,10.0 160.0,-35.0" id="rights" />
+      <text dy="-10">
+        <textPath href="#rights" startOffset="50%"><tspan class="plabel">has license</tspan><tspan class="pname">dcterms:rights</tspan></textPath>
+      </text>
+    <g class="arrow blue">
+      <path d="m 230.0,40.0 160.0,35.0" id="publisher" />
+      <text dy="20">
+        <textPath href="#publisher" startOffset="50%"><tspan class="plabel">is published by</tspan><tspan class="pname">dcterms:publisher</tspan></textPath>
+      </text>
+    </g>
+    </g>
+  </g>
+  <g transform="translate(460,760)">
+    <text x="-100" y="45" class="iri">http://creativecommons.org/licenses/by/3.0/</text>
+    <g transform="scale(1.7) translate(-12,-12)" id="cc-logo">
+      <path style="fill:var(--blue)" d="M11.983 0c-3.292 0-6.19 1.217-8.428 3.485C1.25 5.819 0 8.844 0 12c0 3.189 1.217 6.148 3.522 8.45 2.305 2.3 5.3 3.55 8.461 3.55 3.16 0 6.222-1.25 8.593-3.583C22.815 18.214 24 15.287 24 12c0-3.255-1.186-6.214-3.458-8.483C18.238 1.217 15.275 0 11.983 0zm.033 2.17c2.7 0 5.103 1.02 6.98 2.893 1.843 1.841 2.83 4.274 2.83 6.937 0 2.696-.954 5.063-2.798 6.872-1.943 1.906-4.444 2.926-7.012 2.926-2.601 0-5.038-1.019-6.914-2.893-1.877-1.875-2.93-4.34-2.93-6.905 0-2.597 1.053-5.063 2.93-6.97 1.844-1.874 4.214-2.86 6.914-2.86zM8.68 8.278C6.723 8.278 5.165 9.66 5.165 12c0 2.38 1.465 3.722 3.581 3.722 1.358 0 2.516-.744 3.155-1.874l-1.491-.758c-.333.798-.839 1.037-1.478 1.037-1.105 0-1.61-.917-1.61-2.126 0-1.21.426-2.127 1.61-2.127.32 0 .96.173 1.332.97l1.597-.838c-.68-1.236-1.837-1.728-3.181-1.728zm6.932 0c-1.957 0-3.514 1.382-3.514 3.722 0 2.38 1.464 3.722 3.58 3.722 1.359 0 2.516-.744 3.155-1.874l-1.49-.758c-.333.798-.84 1.037-1.478 1.037-1.105 0-1.611-.917-1.611-2.126 0-1.21.426-2.127 1.61-2.127.32 0 .96.173 1.332.97l1.597-.838c-.68-1.236-1.837-1.728-3.181-1.728z"/>
+    </g>
+  </g>
+  <g transform="translate(440,860)">
+    <g transform="scale(0.07)" style="fill:var(--bg)" id="foaf-logo">
+      <path style="fill:var(--blue)" d="M586.39356 457.21116a193.444215 193.444215 0 1 1-386.88843 0 193.444215 193.444215 0 1 1 386.88843 0z"/>
+      <path d="M552.048366 457.211154a159.09903 159.09903 0 1 1-318.19806 0 159.09903 159.09903 0 1 1 318.19806 0z"/>
+      <path style="fill:var(--blue)" d="M490.93408 438.27081a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0zm-118.69289 0a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0zm656.59918-61.871851a193.444215 193.444215 0 1 1-386.88843 0 193.444215 193.444215 0 1 1 386.88843 0z"/>
+      <path d="M994.49518 376.398949a159.09903 159.09903 0 1 1-318.19806 0 159.09903 159.09903 0 1 1 318.19806 0z"/>
+      <path style="fill:var(--blue)" d="M933.38089 357.458609a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0zm-118.69289 0a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0z"/>
+      <path style="fill:var(--blue)" d="M798.525619 301.1425889a193.444215 193.444215 0 1 1-386.88843 0 193.444215 193.444215 0 1 1 386.88843 0z"/>
+      <path d="M764.18043 301.14258a159.09903 159.09903 0 1 1-318.19806 0 159.09903 159.09903 0 1 1 318.19806 0z"/>
+      <path style="fill:var(--blue)" d="M703.0661422 282.2022345a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0zm-118.6928922 0a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0zm-180.81731 19.3439084a193.444215 193.444215 0 1 1-386.88843 0 193.444215 193.444215 0 1 1 386.88843 0z"/>
+      <path d="M369.21075 301.54613a159.09903 159.09903 0 1 1-318.19806 0 159.09903 159.09903 0 1 1 318.19806 0z"/>
+      <path style="fill:var(--blue)" d="M308.09646 282.605793a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0zm-118.69289 0a38.890875 38.890875 0 1 1-77.78175 0 38.890875 38.890875 0 1 1 77.78175 0z"/>
+    </g>
+    <text x="-15" y="65" class="iri">http://example.org/</text>
+  </g>
+
+  <metadata>
+    <rdf:RDF xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+             xmlns:dcterms="http://purl.org/dc/terms/"
+             xmlns:dctype="http://purl.org/dc/dcmitype/">
+      <dctype:Image rdf:about="">
+        <dcterms:hasPart>
+          <dctype:Image rdf:about="#cc-logo">
+            <dcterms:isFormatOf rdf:resource="https://www.svgrepo.com/svg/330231/creativecommons"/>
+            <dcterms:title xml:lang="en">Creativecommons SVG Vector</dcterms:title>
+            <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
+          </dctype:Image>
+        </dcterms:hasPart>
+        <dcterms:hasPart>
+          <dctype:Image rdf:about="#foaf-logo">
+            <dcterms:isFormatOf rdf:resource="https://upload.wikimedia.org/wikipedia/commons/b/b1/FoafLogo.svg"/>
+            <dcterms:title> xml:lang="en"FOAF Logo</dcterms:title>
+            <dcterms:description xml:lang="en">Public domain, via Wikimedia Commons</dcterms:description>
+            <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/mark/1.0/"/>
+          </dctype:Image>
+        </dcterms:hasPart>
+      </dctype:Image>
+    </rdf:RDF>
+  </metadata>
+</svg>

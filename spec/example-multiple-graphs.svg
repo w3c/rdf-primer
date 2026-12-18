@@ -1,0 +1,18 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+     preserveAspectRatio="xMinYMin meet"
+     viewBox="0 0 850 940" width="638px" height="705px" xml:lang="en">
+  <title>Informal graph of the sample dataset</title>
+  <style>
+    @import url('figures.css');
+    svg { background-color:#333 }
+  </style>
+  <rect class="bg" width="101%" height="101%" x="0" y="0" />
+  <foreignObject x="0" y="0" width="850" height="940">
+    <object xmlns="http://www.w3.org/1999/xhtml" data="include-multiple-graphs-iris.svg#informal">
+    </object>
+  </foreignObject>
+  <foreignObject x="0" y="110" width="850" height="579">
+    <object xmlns="http://www.w3.org/1999/xhtml" data="include-graph-iris.svg#informal">
+    </object>
+  </foreignObject>
+</svg>

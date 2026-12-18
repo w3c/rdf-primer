@@ -1,0 +1,15 @@
+<svg version="1.1" xmlns="http://www.w3.org/2000/svg"
+    preserveAspectRatio="xMinYMin meet"
+    viewBox="0 0 850 579" width="680px" height="463px" xml:lang="en"
+    class="main">
+
+  <title>Informal graph of the sample triples</title>
+
+  <style>@import url('figures.css');</style>
+
+  <rect style="fill:var(--bg)" width="101%" height="101%" x="0" y="0" />
+  <foreignObject x="0" y="0" width="850" height="579">
+    <object xmlns="http://www.w3.org/1999/xhtml" data="include-graph-iris.svg#informal">
+    </object>
+  </foreignObject>
+</svg>

@@ -52,6 +52,8 @@
     .linenum {color: grey}
     code {color: #ff4500;}  /* Old W3C Style */
   </style>
+  <!-- Link CSS used by SVGs, to make Echidna discover and bundle it. -->
+  <link rel="stylesheet" href="figures.css">
 </head>
 
 <body>
@@ -226,8 +228,8 @@
     shows the graph resulting from the sample triples.</p>
 
     <figure id="fig1">
-      <img class="graph" src="example-graph.jpg"
-                alt="Informal graphs of the sample triples">
+      <a href="example-graph.svg"><object data="example-graph.svg"
+          aria-label="Informal graphs of the sample triples"></object></a>
       <figcaption>Informal graph of the sample triples</figcaption>
     </figure>
 
@@ -385,8 +387,8 @@
     IRI.</p>
 
     <figure id="fig2">
-      <img class="graph" src="example-blank-node.jpg"
-                alt="Blank node example: cypress tree">
+      <a href="example-blank-node.svg"><object data="example-blank-node.svg"
+        aria-label="Blank node example: cypress tree"></object></a>
       <figcaption>Informal blank node example: the background of the Mona Lisa depicts
         an unnamed resource that belongs to the class of cypress trees.</figcaption>
     </figure>
@@ -402,7 +404,8 @@
 
     <figure id="fig3">
       <a href="example-triple-annotation.svg">
-        <object data="example-triple-annotation.svg"></object>
+        <object data="example-triple-annotation.svg"
+                aria-label="Triple annotation: concrete statement"></object>
       </a>
       <figcaption>Informal triple annotation example: a concretization of a
       statement described with its own characteristics.</figcaption>
@@ -524,8 +527,8 @@
     [[RDF11-DATASETS]]. </p>
 
     <figure id="fig4">
-      <img class="graph" src="example-multiple-graphs.jpg"
-                alt="Informal graph of the sample dataset">
+      <a href="example-multiple-graphs.svg"><object data="example-multiple-graphs.svg"
+          aria-label="Informal graph of the sample dataset"></object></a>
       <figcaption>Informal graph of the sample dataset</figcaption>
     </figure>
 
@@ -762,8 +765,8 @@
       <p>The figure below shows the triples resulting from the example:</p>
 
       <figure id="fig5">
-        <img style="width: 75%" src="example-graph-iris.jpg"
-                  alt="Graph of the sample triples">
+        <a href="example-graph.svg"><object data="example-graph-iris.svg"
+             aria-label="Graph of the sample triples"></object></a>
         <figcaption>RDF graph resulting from the N-Triples example</figcaption>
       </figure>
 
@@ -992,8 +995,8 @@
       <p>The figure below shows the triples resulting from this example.</p>
 
       <figure id="fig6">
-        <img style="width: 75%" src="example-multiple-graphs-iris.jpg"
-                  alt="Triples resulting from the TriG example">
+        <a href="example-multiple-graphs-iris.svg"><object data="example-multiple-graphs-iris.svg"
+             aria-label="Triples resulting from the TriG example"></object></a>
         <figcaption>Triples resulting from the TriG example</figcaption>
       </figure>
     </section>
